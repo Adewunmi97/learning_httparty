@@ -1,0 +1,25 @@
+Exercises and Practice Activities
+To solidify your understanding of making GET requests, try the following exercises. Focus on observing the status code, headers, and the raw body of the response.
+
+1. Basic Net::HTTP Request:
+
+Choose a simple public API endpoint that returns a small amount of data (e.g., https://api.coindesk.com/v1/bpi/currentprice.json for Bitcoin price, or https://pokeapi.co/api/v2/pokemon/ditto/).
+Use Net::HTTP to make a GET request to this endpoint.
+Print the HTTP status code, the Content-Type header, and the entire response body.
+
+
+2. HTTParty with Query Parameters:
+
+Use the https://jsonplaceholder.typicode.com/todos endpoint.
+Make a GET request using HTTParty to fetch todos for a specific user, e.g., userId=5.
+Print the status code and the first 500 characters of the response body.
+Experiment with another query parameter, for example, completed=false, to fetch only uncompleted todos for that user.
+
+
+3. HTTParty Class for a Specific API:
+
+Create a Ruby class named GitHubZenClient.
+Include HTTParty and set base_uri to https://api.github.com.
+Implement a class method self.get_zen_quote that makes a GET request to the /zen endpoint.
+Implement another class method self.get_octocat_status that makes a GET request to /octocat (this endpoint returns a random phrase from the GitHub Octocat).
+Call both methods and print their respective response bodies and status codes. Remember to include a User-Agent header for GitHub APIs.
